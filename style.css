@@ -1,0 +1,25 @@
+body {
+    background-color: #eee;
+    text-align: center;
+    padding-top: 50px;
+}
+
+.box {
+    background: white;
+    display: inline-block;
+    padding: 20px;
+    border-radius: 10px;
+    border: 2px solid #333;
+}
+
+input {
+    display: block;
+    margin: 10px auto;
+    padding: 5px;
+}
+
+button {
+    padding: 10px;
+    margin: 5px;
+    cursor: pointer;
+}
